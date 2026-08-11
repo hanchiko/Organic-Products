@@ -708,7 +708,7 @@
   <!-- PRODUCTS SECTION -->
   <section class="products-section" id="products">
     <div class="section-title">
-      <h2>ನಮ್ಮ ಉತ್ಪನ್ನಗಳು (Our Products)</h2>
+      <h2>ನಮ್ಮ ಉತ್ಪನ್ನಗಳು</h2>
     </div>
 
     <!-- CATEGORY FILTER -->
@@ -849,7 +849,7 @@
 
       <!-- Masala & Powders Category -->
       <div class="product-card" data-cat="powders" data-title="Masala majjige pudi">
-        <div class="product-image" onclick="openImageModal('masala_majjige_pudi.jpeg', 'Masala majjige pudi')">
+        <div class="product-image" onclick="openImageModal('masala_majjige_pudi.jpg', 'Masala majjige pudi')">
           <img src="masala_majjige_pudi.jpg" alt="Masala majjige pudi">
         </div>
         <div class="product-info">
@@ -1030,7 +1030,7 @@
       </div>
 
 	  	  	  <div class="product-card" data-cat="snacks" data-title="Chakli">
-        <div class="product-image" onclick="openImageModal('lemonchat.jpg', 'Chakli')">
+        <div class="product-image" onclick="openImageModal('chakli.jpg', 'Chakli')">
           <img src="chakli.jpg" alt="Chakli">
         </div>
         <div class="product-info">
@@ -1209,7 +1209,7 @@
 	  
 	  
 	    <div class="product-card" data-cat="snacks" data-title="Halsin papad">
-        <div class="product-image" onclick="openImageModal('Halsin papad.jpg', 'Halsin papad')">
+        <div class="product-image" onclick="openImageModal('Halsinpapad.jpg', 'Halsin papad')">
           <img src="Halsinpapad.jpg" alt="Halsin papad">
         </div>
         <div class="product-info">
@@ -1260,7 +1260,7 @@
 	  
 	  
 	     <div class="product-card" data-cat="snacks" data-title="Jackfuit chips">
-        <div class="product-image" onclick="openImageModal('Jackfuitchips.jpg', 'Jackfuit chips')">
+        <div class="product-image" onclick="openImageModal('Jackfuit chips.jpg', 'Jackfuit chips')">
           <img src="Jackfuit chips.jpg" alt="Jackfuit chips">
         </div>
         <div class="product-info">
@@ -1390,15 +1390,15 @@
   <script>
     // TODO: replace with your real WhatsApp business number
     // Format: country code + number, no "+", no spaces, no dashes (e.g. 919876543210)
-    const ORDER_WHATSAPP_NUMBER = '91XXXXXXXXXX';
+    const ORDER_WHATSAPP_NUMBER = '916361431708';
 
     // Opens WhatsApp with a pre-filled order message for the clicked product
     function openOrderModal(productName, weight, price) {
       const message =
         `Hello! I would like to order:\n\n` +
-        `*Product:* ${productName}\n` +
-        `*Quantity:* ${weight}\n` +
-        `*Price:* ₹${price}\n\n` +
+        `Product: ${productName}\n` +
+        `Quantity: ${weight}\n` +
+        `Price: ₹${price}\n\n` +
         `Please confirm availability and delivery details.`;
 
       const url = `https://wa.me/${ORDER_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
